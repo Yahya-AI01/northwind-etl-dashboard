@@ -1,0 +1,40 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/C:/Users/gucd4/Desktop/TOS_DI-20231002_2031-V8.8.8SNAPSHOT/plugins/org.eclipse.m2e.maven.runtime.slf4j.simple_1.18.0.20210402-1458/jars/slf4j-simple-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [file:/C:/Users/gucd4/Desktop/TOS_DI-20231002_2031-V8.8.8SNAPSHOT/configuration/org.eclipse.osgi/400/0/.cp/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.SimpleLoggerFactory]
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------< org.example.northwind.job:employee_territories >-----------
+[INFO] Building NORTHWIND employee_territories-0.1.0 (0.1,Job Designs) 0.1.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The POM for org.talend.components:talendcsv:jar:1.1.0 is missing, no dependency information available
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ employee_territories ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:compile (default-compile) @ employee_territories ---
+[INFO] Not compiling main sources
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ employee_territories ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:testCompile (default-testCompile) @ employee_territories ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.22.2:test (default-test) @ employee_territories ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- maven-jar-plugin:3.0.2:jar (default-jar) @ employee_territories ---
+[INFO] Building jar: C:\Users\gucd4\Desktop\TOS_DI-20231002_2031-V8.8.8SNAPSHOT\workspace\NORTHWIND\poms\jobs\process\employee_territories_0.1\target\employee_territories_0_1.jar
+[INFO] 
+[INFO] --- maven-assembly-plugin:3.6.0:single (default) @ employee_territories ---
+[INFO] Reading assembly descriptor: C:\Users\gucd4\Desktop\TOS_DI-20231002_2031-V8.8.8SNAPSHOT\workspace\NORTHWIND\poms\jobs\process\employee_territories_0.1/src/main/assemblies/assembly.xml
+[INFO] Building zip: C:\Users\gucd4\Desktop\TOS_DI-20231002_2031-V8.8.8SNAPSHOT\workspace\NORTHWIND\poms\jobs\process\employee_territories_0.1\target\employee_territories_0_1.zip
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.808 s
+[INFO] Finished at: 2025-02-22T23:05:12+01:00
+[INFO] ------------------------------------------------------------------------

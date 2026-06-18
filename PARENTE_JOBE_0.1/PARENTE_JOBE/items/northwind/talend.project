@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_OMi4MOomEe-AFZ14zy_iUw" label="northwind" description="" language="java" technicalLabel="NORTHWIND" local="true" author="_OMi4MeomEe-AFZ14zy_iUw" productVersion="Talend Open Studio for Data Integration-8.8.8.20231002_2031-SNAPSHOT" itemsRelationVersion="1.3" bigData="false">
+    <migrationTask xmi:id="_OM0mx-omEe-AFZ14zy_iUw" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_OMi4MeomEe-AFZ14zy_iUw" login="yqhyq@gmail.com" password="D41D8CD98F00B204E9800998ECF8427E"/>
+</xmi:XMI>

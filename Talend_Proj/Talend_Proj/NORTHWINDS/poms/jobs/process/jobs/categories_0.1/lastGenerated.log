@@ -1,0 +1,76 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/C:/Users/gucd4/Desktop/TOS_DI-20231002_2031-V8.8.8SNAPSHOT/plugins/org.eclipse.m2e.maven.runtime.slf4j.simple_1.18.0.20210402-1458/jars/slf4j-simple-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [file:/C:/Users/gucd4/Desktop/TOS_DI-20231002_2031-V8.8.8SNAPSHOT/configuration/org.eclipse.osgi/400/0/.cp/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.SimpleLoggerFactory]
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< org.example.northwind.job:categories >----------------
+[INFO] Building NORTHWIND categories-0.1.0 (0.1,Job Designs) 0.1.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.pom (15 kB at 11 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/plugins/maven-plugins/39/maven-plugins-39.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/plugins/maven-plugins/39/maven-plugins-39.pom (8.1 kB at 27 kB/s)
+[WARNING] The POM for org.talend.components:talendcsv:jar:1.1.0 is missing, no dependency information available
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ categories ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:compile (default-compile) @ categories ---
+[INFO] Downloading from : https://oss.sonatype.org/content/repositories/plexus-snapshots/org/eclipse/platform/org.eclipse.osgi/maven-metadata.xml
+[INFO] Downloading from : https://repository.apache.org/snapshots/org/eclipse/platform/org.eclipse.osgi/maven-metadata.xml
+[INFO] Not compiling main sources
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ categories ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:testCompile (default-testCompile) @ categories ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.22.2:test (default-test) @ categories ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- maven-jar-plugin:3.0.2:jar (default-jar) @ categories ---
+[INFO] Building jar: C:\Users\gucd4\Desktop\TOS_DI-20231002_2031-V8.8.8SNAPSHOT\workspace\NORTHWIND\poms\jobs\process\categories_0.1\target\categories_0_1.jar
+[INFO] 
+[INFO] --- maven-assembly-plugin:3.6.0:single (default) @ categories ---
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.1.0/plexus-component-annotations-2.1.0.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-component-annotations/2.1.0/plexus-component-annotations-2.1.0.pom (750 B at 2.8 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.3.2/maven-common-artifact-filters-3.3.2.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.3.2/maven-common-artifact-filters-3.3.2.pom (5.3 kB at 21 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-components/37/maven-shared-components-37.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-components/37/maven-shared-components-37.pom (4.9 kB at 17 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/maven-parent/37/maven-parent-37.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/maven-parent/37/maven-parent-37.pom (46 kB at 106 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.pom (6.0 kB at 26 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom (3.2 kB at 9.6 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom (3.9 kB at 11 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-components/36/maven-shared-components-36.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-components/36/maven-shared-components-36.pom (4.9 kB at 28 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/maven-parent/36/maven-parent-36.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/maven-parent/36/maven-parent-36.pom (45 kB at 239 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/apache/26/apache-26.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/apache/26/apache-26.pom (21 kB at 26 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom (6.0 kB at 14 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom (6.3 kB at 24 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.jar
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.3.2/maven-common-artifact-filters-3.3.2.jar
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar (26 kB at 21 kB/s)
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.jar (55 kB at 43 kB/s)
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.3.2/maven-common-artifact-filters-3.3.2.jar (58 kB at 43 kB/s)
+[INFO] Reading assembly descriptor: C:\Users\gucd4\Desktop\TOS_DI-20231002_2031-V8.8.8SNAPSHOT\workspace\NORTHWIND\poms\jobs\process\categories_0.1/src/main/assemblies/assembly.xml
+[INFO] Building zip: C:\Users\gucd4\Desktop\TOS_DI-20231002_2031-V8.8.8SNAPSHOT\workspace\NORTHWIND\poms\jobs\process\categories_0.1\target\categories_0_1.zip
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.233 s
+[INFO] Finished at: 2025-02-22T23:05:04+01:00
+[INFO] ------------------------------------------------------------------------

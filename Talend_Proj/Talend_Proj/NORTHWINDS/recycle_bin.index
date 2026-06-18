@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin">
+  <deletedItems id="_bIJL8OomEe-AFZ14zy_iUw" path="" type="METADATA_CONNECTIONS"/>
+  <deletedItems id="_XAR8cOrbEe-57Oj4O8W5IQ" path="" type="METADATA_FILE_DELIMITED"/>
+  <deletedItems id="_LBy9wOrGEe-57Oj4O8W5IQ" path="" type="PROCESS"/>
+  <deletedItems id="_NmBOAOrGEe-57Oj4O8W5IQ" path="" type="PROCESS"/>
+  <deletedItems id="_aEofUOx9Ee-mgpNNHKH2OA" path="" type="PROCESS"/>
+  <deletedItems id="_kWZOgOrGEe-57Oj4O8W5IQ" path="" type="PROCESS"/>
+</recyclebin:RecycleBin>

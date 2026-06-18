@@ -1,0 +1,50 @@
+employee_id;territory_id;region_id;territory_description
+1;06897;1;Wilton
+1;19713;1;Neward
+2;01581;1;Westboro
+2;01730;1;Bedford
+2;01833;1;Georgetow
+2;02116;1;Boston
+2;02139;1;Cambridge
+2;02184;1;Braintree
+2;40222;1;Louisville
+3;30346;4;Atlanta
+3;31406;4;Savannah
+3;32859;4;Orlando
+3;33607;4;Tampa
+4;20852;1;Rockville
+4;27403;1;Greensboro
+4;27511;1;Cary
+5;02903;1;Providence
+5;07960;1;Morristown
+5;08837;1;Edison
+5;10019;1;New York
+5;10038;1;New York
+5;11747;1;Mellvile
+5;14450;1;Fairport
+6;85014;2;Phoenix
+6;85251;2;Scottsdale
+6;98004;2;Bellevue
+6;98052;2;Redmond
+6;98104;2;Seattle
+7;60179;2;Hoffman Estates
+7;60601;2;Chicago
+7;80202;2;Denver
+7;80909;2;Colorado Springs
+7;90405;2;Santa Monica
+7;94025;2;Menlo Park
+7;94105;2;San Francisco
+7;95008;2;Campbell
+7;95054;2;Santa Clara
+7;95060;2;Santa Cruz
+8;19428;3;Philadelphia
+8;44122;3;Beachwood
+8;45839;3;Findlay
+8;53404;3;Racine
+9;03049;3;Hollis
+9;03801;3;Portsmouth
+9;48075;3;Southfield
+9;48084;3;Troy
+9;48304;3;Bloomfield Hills
+9;55113;3;Roseville
+9;55439;3;Minneapolis
