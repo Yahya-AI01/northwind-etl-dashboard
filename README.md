@@ -1,2 +1,20 @@
-# northwind-etl-dashboard
-Decision Support System project using SQL, Talend ETL and Python Dash. Data extraction, transformation, loading and dashboard visualization based on the Northwind database.
+# Northwind ETL Dashboard
+
+## Technologies
+- SQL
+- Talend ETL
+- Python Dash
+
+## Project Workflow
+SQL Database → Talend ETL → CSV Files → Dash Dashboard
+
+## Features
+- Sales Analysis
+- Employee Analysis
+- Shipping Analysis
+- Product Analysis
+- Customer Analysis
+- Logistics Analysis
+
+## Author
+Yahya Misky
